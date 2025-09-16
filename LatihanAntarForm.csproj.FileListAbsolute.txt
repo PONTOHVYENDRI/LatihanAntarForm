@@ -1,0 +1,12 @@
+C:\Visual Programming\LatihanAntarForm\LatihanAntarForm\bin\Debug\LatihanAntarForm.exe.config
+C:\Visual Programming\LatihanAntarForm\LatihanAntarForm\bin\Debug\LatihanAntarForm.exe
+C:\Visual Programming\LatihanAntarForm\LatihanAntarForm\bin\Debug\LatihanAntarForm.pdb
+C:\Visual Programming\LatihanAntarForm\LatihanAntarForm\obj\Debug\LatihanAntarForm.csproj.AssemblyReference.cache
+C:\Visual Programming\LatihanAntarForm\LatihanAntarForm\obj\Debug\LatihanAntarForm.FrmLogin.resources
+C:\Visual Programming\LatihanAntarForm\LatihanAntarForm\obj\Debug\LatihanAntarForm.FrmMain.resources
+C:\Visual Programming\LatihanAntarForm\LatihanAntarForm\obj\Debug\LatihanAntarForm.Properties.Resources.resources
+C:\Visual Programming\LatihanAntarForm\LatihanAntarForm\obj\Debug\LatihanAntarForm.csproj.GenerateResource.cache
+C:\Visual Programming\LatihanAntarForm\LatihanAntarForm\obj\Debug\LatihanAntarForm.csproj.CoreCompileInputs.cache
+C:\Visual Programming\LatihanAntarForm\LatihanAntarForm\obj\Debug\LatihanAntarForm.exe
+C:\Visual Programming\LatihanAntarForm\LatihanAntarForm\obj\Debug\LatihanAntarForm.pdb
+C:\Visual Programming\LatihanAntarForm\LatihanAntarForm\obj\Debug\LatihanAntarForm.exe.config
